@@ -2,7 +2,7 @@
 ***
 ***
 
-# [**→购入通道←**](http://dt1.8tupian.com/8364a10b5800.pg0)
+# [**→购入通道←**](https://www.2faka.com/item/DF670089A9E1)
 
 
 
