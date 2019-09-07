@@ -2,7 +2,7 @@
 ***
 ***
 
-# [**→购入通道←**](https://www.2faka.com/item/DF670089A9E1)
+# [**→购入通道←**](https://sns.io/sell/RECQ3GOW)
 
 
 
